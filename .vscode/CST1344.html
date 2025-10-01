@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CST1344 - Web Programming</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="CST1344.js" defer></script>
+</head>
+<body>
+   <h1> Welcome To web Programming Tast1</h1>
+   <p> This is my first web programming task</p>
+   <div class="container">
+    <input type="Add Task1" placeholder="Add Task1">
+    <button>Add Task1</button>
+   </div>
+   <ul id="itemlist">
+    </ul>
+    <script>
+    function addItem() {
+      const input = document.getElementById("itemInput");
+      const itemText = input.value.trim();
+
+      if (itemText !== "") {
+        const li = document.createElement("li");
+        li.textContent = itemText;
+        document.getElementById("itemList").appendChild(li);
+        input.value = ""; // clear input after adding
+        input.focus();    // keep cursor ready
+      }
+    }
+  </script>
+    
+</body
